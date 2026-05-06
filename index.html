@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Jelajahi keindahan Indonesia melalui tipografi visual yang memukau. Sebuah pengalaman scroll horizontal yang menampilkan pesona Nusantara.">
+    <title>Nusantara — Keindahan Indonesia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background layers for crossfade -->
+    <div class="bg-layer" id="bg-0" style="background-image: url('images/dark_ocean.png');" data-active="true"></div>
+    <div class="bg-layer" id="bg-1" style="background-image: url('images/indonesia_sunset.png');"></div>
+    <div class="bg-layer" id="bg-2" style="background-image: url('images/borobudur_dawn.png');"></div>
+    <div class="bg-layer" id="bg-3" style="background-image: url('images/bromo_volcano.png');"></div>
+    <div class="bg-layer" id="bg-4" style="background-image: url('images/raja_ampat.png');"></div>
+    <div class="bg-layer" id="bg-5" style="background-image: url('images/bali_rice_terrace.png');"></div>
+
+    <!-- Dark overlay for readability -->
+    <div class="bg-overlay"></div>
+
+    <!-- Scroll progress bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-left">
+            <a href="#" class="nav-link" data-section="0">Beranda</a>
+            <a href="#" class="nav-link active" data-section="1">Pesona</a>
+            <a href="#" class="nav-link" data-section="2">Warisan</a>
+            <a href="#" class="nav-link" data-section="3">Alam</a>
+        </div>
+        <div class="nav-right">
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section indicator -->
+    <div class="section-indicator" id="sectionIndicator">
+        <span class="indicator-current">01</span>
+        <span class="indicator-divider">/</span>
+        <span class="indicator-total">06</span>
+    </div>
+
+    <!-- Horizontal scroll container -->
+    <div class="horizontal-container" id="horizontalContainer">
+        <div class="scroll-track" id="scrollTrack">
+
+            <!-- Section 1: Hero / Intro -->
+            <section class="panel panel-hero" data-bg="0" id="section-hero">
+                <div class="panel-content hero-content">
+                    <div class="hero-top-label">
+                        <span class="label-line"></span>
+                        <span class="label-text">Menjelajahi Nusantara</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line" data-delay="0">Nusa</span>
+                        <span class="title-line" data-delay="1">ntara.</span>
+                    </h1>
+                    <p class="hero-subtitle">17.000 Pulau, Satu Jiwa</p>
+                    <div class="hero-bottom">
+                        <div class="hero-desc">
+                            <p>Sebuah perjalanan visual<br>melalui keindahan Indonesia<br>yang tak terhingga.</p>
+                        </div>
+                        <div class="scroll-hint" id="scrollHint">
+                            <span class="hint-text">Geser</span>
+                            <div class="hint-arrow">
+                                <svg width="40" height="16" viewBox="0 0 40 16" fill="none">
+                                    <path d="M0 8H38M38 8L31 1M38 8L31 15" stroke="white" stroke-width="1.5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-deco hero-deco">
+                    <span class="deco-text">Part 01</span>
+                </div>
+
+                <!-- Detail Section -->
+                <div class="panel-detail" id="detail-hero">
+                    <div class="detail-inner">
+                        <span class="detail-label">Tentang Nusantara</span>
+                        <h3 class="detail-title">Kepulauan Terbesar di Dunia</h3>
+                        <p class="detail-text">Indonesia adalah negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau yang membentang dari Sabang hingga Merauke. Terletak di antara dua benua dan dua samudra, Indonesia memiliki keanekaragaman budaya, bahasa, dan alam yang luar biasa.</p>
+                        <p class="detail-text">Dengan populasi lebih dari 270 juta jiwa dan lebih dari 700 bahasa daerah, Indonesia merupakan mozaik peradaban yang unik dan memukau dunia.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">17,000+</span><span class="stat-label">Pulau</span></div>
+                            <div class="stat-item"><span class="stat-number">270 Jt</span><span class="stat-label">Penduduk</span></div>
+                            <div class="stat-item"><span class="stat-number">700+</span><span class="stat-label">Bahasa</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll down hint -->
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+            </section>
+
+            <!-- Section 2: Senja di Pantai -->
+            <section class="panel panel-senja" data-bg="1" id="section-senja">
+                <div class="panel-content">
+                    <div class="typo-block">
+                        <span class="typo-label">Senja Di Pantai</span>
+                        <h2 class="typo-title split-reveal">
+                            <span>Swas</span>
+                            <span>tamita.</span>
+                        </h2>
+                        <p class="typo-desc">Cahaya senja yang jatuh<br>di atas lautan Indonesia,<br>membawa kedamaian
+                            abadi.</p>
+                        <div class="typo-meta">
+                            <span class="meta-author">Pesona Nusantara</span>
+                            <span class="meta-arrow">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="15" stroke="white" stroke-width="1" />
+                                    <path d="M12 16H20M20 16L17 13M20 16L17 19" stroke="white" stroke-width="1.5" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-image-card card-float-1">
+                    <img src="images/indonesia_sunset.png" alt="Senja di Pantai Indonesia">
+                    <span class="card-caption">Pantai Selatan</span>
+                </div>
+
+                <div class="panel-detail" id="detail-senja">
+                    <div class="detail-inner">
+                        <span class="detail-label">Senja Di Pantai</span>
+                        <h3 class="detail-title">Pesona Pantai Indonesia</h3>
+                        <p class="detail-text">Indonesia memiliki lebih dari 54.000 km garis pantai yang membentang di seluruh nusantara. Setiap pantai menawarkan keindahan yang berbeda — dari pasir putih Lombok hingga tebing kapur Uluwatu.</p>
+                        <p class="detail-text">Senja di pantai Indonesia menjadi momen magis yang memikat wisatawan dari seluruh dunia. Langit berubah warna menjadi jingga keemasan, menciptakan siluet sempurna di cakrawala.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">54,000</span><span class="stat-label">Km Pantai</span></div>
+                            <div class="stat-item"><span class="stat-number">300+</span><span class="stat-label">Pantai Eksotis</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+                <div class="panel-deco">
+                    <span class="deco-text">Part 02</span>
+                </div>
+            </section>
+
+            <!-- Section 3: Borobudur -->
+            <section class="panel panel-borobudur" data-bg="2" id="section-borobudur">
+                <div class="panel-content">
+                    <div class="typo-block typo-right">
+                        <span class="typo-label">Warisan Dunia</span>
+                        <h2 class="typo-title split-reveal">
+                            <span>Boro</span>
+                            <span>budur.</span>
+                        </h2>
+                        <p class="typo-desc">Candi megah peninggalan<br>abad ke-9 yang menjadi<br>keajaiban dunia.</p>
+                        <div class="typo-meta">
+                            <span class="meta-author">Jawa Tengah</span>
+                            <span class="meta-arrow">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="15" stroke="white" stroke-width="1" />
+                                    <path d="M12 16H20M20 16L17 13M20 16L17 19" stroke="white" stroke-width="1.5" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-image-card card-float-2">
+                    <img src="images/borobudur_dawn.png" alt="Candi Borobudur">
+                    <span class="card-caption">Magelang, Jawa Tengah</span>
+                </div>
+
+                <div class="panel-detail" id="detail-borobudur">
+                    <div class="detail-inner">
+                        <span class="detail-label">Warisan Dunia UNESCO</span>
+                        <h3 class="detail-title">Candi Buddha Terbesar</h3>
+                        <p class="detail-text">Candi Borobudur dibangun pada abad ke-9 oleh Dinasti Syailendra. Dengan lebih dari 2.672 panel relief dan 504 arca Buddha, Borobudur merupakan candi Buddha terbesar di dunia.</p>
+                        <p class="detail-text">Setiap pagi, ribuan wisatawan datang menyaksikan matahari terbit di atas candi ini — sebuah pengalaman spiritual yang tak terlupakan di tengah kabut Magelang.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">Abad 9</span><span class="stat-label">Dibangun</span></div>
+                            <div class="stat-item"><span class="stat-number">2,672</span><span class="stat-label">Panel Relief</span></div>
+                            <div class="stat-item"><span class="stat-number">504</span><span class="stat-label">Arca Buddha</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+                <div class="panel-deco">
+                    <span class="deco-text">Part 03</span>
+                </div>
+            </section>
+
+            <!-- Section 4: Gunung Bromo -->
+            <section class="panel panel-bromo" data-bg="3" id="section-bromo">
+                <div class="panel-content">
+                    <div class="typo-block">
+                        <span class="typo-label">Puncak Alam</span>
+                        <h2 class="typo-title split-reveal massive">
+                            <span>Bro</span>
+                            <span>mo.</span>
+                        </h2>
+                        <p class="typo-desc">Lautan pasir dan kabut<br>menyelimuti keagungan<br>sang gunung berapi.</p>
+                        <div class="typo-meta">
+                            <span class="meta-author">Jawa Timur</span>
+                            <span class="meta-arrow">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="15" stroke="white" stroke-width="1" />
+                                    <path d="M12 16H20M20 16L17 13M20 16L17 19" stroke="white" stroke-width="1.5" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-image-card card-float-3">
+                    <img src="images/bromo_volcano.png" alt="Gunung Bromo">
+                    <span class="card-caption">Taman Nasional Bromo</span>
+                </div>
+
+                <div class="panel-detail" id="detail-bromo">
+                    <div class="detail-inner">
+                        <span class="detail-label">Puncak Alam</span>
+                        <h3 class="detail-title">Gunung Berapi Ikonik</h3>
+                        <p class="detail-text">Gunung Bromo (2.329 mdpl) terletak di Taman Nasional Bromo Tengger Semeru, Jawa Timur. Kawah aktifnya yang mengeluarkan asap putih di tengah lautan pasir menciptakan pemandangan yang surealis.</p>
+                        <p class="detail-text">Suku Tengger yang tinggal di sekitar Bromo setiap tahun mengadakan upacara Yadnya Kasada — melempar sesaji ke dalam kawah sebagai bentuk rasa syukur.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">2,329</span><span class="stat-label">Mdpl</span></div>
+                            <div class="stat-item"><span class="stat-number">800</span><span class="stat-label">Ha Lautan Pasir</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+                <div class="panel-deco">
+                    <span class="deco-text">Part 04</span>
+                </div>
+            </section>
+
+            <!-- Section 5: Raja Ampat -->
+            <section class="panel panel-raja" data-bg="4" id="section-raja">
+                <div class="panel-content">
+                    <div class="typo-block typo-right">
+                        <span class="typo-label">Surga Tersembunyi</span>
+                        <h2 class="typo-title split-reveal">
+                            <span>Aru</span>
+                            <span>nika.</span>
+                        </h2>
+                        <p class="typo-desc">Perairan kristal Raja Ampat,<br>surga bawah laut yang<br>tiada
+                            bandingannya.</p>
+                        <div class="typo-meta">
+                            <span class="meta-author">Papua Barat</span>
+                            <span class="meta-arrow">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="15" stroke="white" stroke-width="1" />
+                                    <path d="M12 16H20M20 16L17 13M20 16L17 19" stroke="white" stroke-width="1.5" />
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-image-card card-float-4">
+                    <img src="images/raja_ampat.png" alt="Raja Ampat">
+                    <span class="card-caption">Kepulauan Raja Ampat</span>
+                </div>
+
+                <div class="panel-detail" id="detail-raja">
+                    <div class="detail-inner">
+                        <span class="detail-label">Surga Tersembunyi</span>
+                        <h3 class="detail-title">Surga Bawah Laut Dunia</h3>
+                        <p class="detail-text">Raja Ampat di Papua Barat memiliki 75% spesies karang dunia dan lebih dari 1.500 spesies ikan. Perairan kristalnya menjadikan Raja Ampat sebagai destinasi diving nomor satu di dunia.</p>
+                        <p class="detail-text">Keempat pulau utamanya — Waigeo, Batanta, Salawati, dan Misool — menyimpan keajaiban alam yang belum banyak terjamah manusia.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">75%</span><span class="stat-label">Karang Dunia</span></div>
+                            <div class="stat-item"><span class="stat-number">1,500+</span><span class="stat-label">Spesies Ikan</span></div>
+                            <div class="stat-item"><span class="stat-number">4</span><span class="stat-label">Pulau Utama</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+                <div class="panel-deco">
+                    <span class="deco-text">Part 05</span>
+                </div>
+            </section>
+
+            <!-- Section 6: Closing / Bali -->
+            <section class="panel panel-closing" data-bg="5" id="section-closing">
+                <div class="panel-content closing-content">
+                    <div class="closing-top">
+                        <span class="typo-label">Pulau Dewata</span>
+                    </div>
+                    <h2 class="closing-title">
+                        <span class="closing-line">Indonesia</span>
+                        <span class="closing-line outline">Memukau</span>
+                        <span class="closing-line">Dunia.</span>
+                    </h2>
+                    <div class="closing-bottom">
+                        <div class="closing-info">
+                            <p class="closing-desc">Dari Sabang sampai Merauke,<br>keindahan tanpa batas
+                                menanti<br>untuk dijelajahi.</p>
+                        </div>
+                        <div class="closing-credit">
+                            <span>Created by</span>
+                            <strong>Nusantara Visual</strong>
+                        </div>
+                        <div class="closing-arrow">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="23" stroke="white" stroke-width="1.5" />
+                                <path d="M18 24H30M30 24L26 20M30 24L26 28" stroke="white" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-detail" id="detail-closing">
+                    <div class="detail-inner">
+                        <span class="detail-label">Pulau Dewata</span>
+                        <h3 class="detail-title">Bali, Jendela Indonesia</h3>
+                        <p class="detail-text">Bali bukan hanya sekadar pulau wisata — ia adalah representasi budaya Indonesia yang hidup. Dari tarian Kecak di Uluwatu hingga sawah terasering Tegallalang, Bali mengundang dunia untuk jatuh cinta pada Indonesia.</p>
+                        <p class="detail-text">Pulau seluas 5.780 km² ini menerima jutaan wisatawan setiap tahunnya dan telah menjadi ikon pariwisata Indonesia di mata dunia.</p>
+                        <div class="detail-stats">
+                            <div class="stat-item"><span class="stat-number">5,780</span><span class="stat-label">Km² Luas</span></div>
+                            <div class="stat-item"><span class="stat-number">6 Jt+</span><span class="stat-label">Wisatawan/Thn</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-hint">
+                    <span>Scroll ke bawah</span>
+                    <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 0V22M8 22L1 15M8 22L15 15" stroke="white" stroke-width="1.5"/></svg>
+                </div>
+                <div class="panel-deco">
+                    <span class="deco-text">Part 06</span>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Dot Navigation -->
+    <div class="dot-nav" id="dotNav">
+        <button class="dot active" data-index="0" aria-label="Section 1"></button>
+        <button class="dot" data-index="1" aria-label="Section 2"></button>
+        <button class="dot" data-index="2" aria-label="Section 3"></button>
+        <button class="dot" data-index="3" aria-label="Section 4"></button>
+        <button class="dot" data-index="4" aria-label="Section 5"></button>
+        <button class="dot" data-index="5" aria-label="Section 6"></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
